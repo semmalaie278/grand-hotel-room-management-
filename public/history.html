@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking History | Hotel Reservation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="alert-box"></div>
+
+    <div class="sidebar">
+        <h2><i class="fas fa-hotel"></i> Grand Hotel</h2>
+        <a href="index.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="guests.html"><i class="fas fa-users"></i> Guests</a>
+        <a href="rooms.html"><i class="fas fa-door-open"></i> Rooms</a>
+        <a href="booking.html"><i class="fas fa-calendar-check"></i> Book Room</a>
+        <a href="history.html" class="active"><i class="fas fa-history"></i> History</a>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Booking History</h1>
+        </header>
+
+        <div class="table-container mt-3">
+            <h3 class="mb-3">All Reservations</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Guest Name</th>
+                        <th>Room</th>
+                        <th>Check-in</th>
+                        <th>Check-out</th>
+                        <th>Total Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="bookings-table-body">
+                    <!-- Booking records injected here via app.js -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

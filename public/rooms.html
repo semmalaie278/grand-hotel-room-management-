@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms | Hotel Reservation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="alert-box"></div>
+
+    <div class="sidebar">
+        <h2><i class="fas fa-hotel"></i> Grand Hotel</h2>
+        <a href="index.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="guests.html"><i class="fas fa-users"></i> Guests</a>
+        <a href="rooms.html" class="active"><i class="fas fa-door-open"></i> Rooms</a>
+        <a href="booking.html"><i class="fas fa-calendar-check"></i> Book Room</a>
+        <a href="history.html"><i class="fas fa-history"></i> History</a>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Room Management</h1>
+        </header>
+
+        <div class="form-container">
+            <h3 class="mb-3">Add New Room</h3>
+            <form id="add-room-form">
+                <div class="dashboard-cards">
+                    <div class="form-group">
+                        <label>Room Number</label>
+                        <input type="text" id="room_number" class="form-control" placeholder="e.g. 101, 201A" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Room Type</label>
+                        <select id="room_type" class="form-control" required>
+                            <option value="Single">Single</option>
+                            <option value="Double">Double</option>
+                            <option value="Deluxe">Deluxe</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dashboard-cards">
+                    <div class="form-group">
+                        <label>Price Per Night ($)</label>
+                        <input type="number" step="0.01" id="price" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Status</label>
+                        <select id="status" class="form-control" required>
+                            <option value="Available">Available</option>
+                            <option value="Booked">Booked</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Room</button>
+            </form>
+        </div>
+
+        <div class="table-container mt-3">
+            <h3 class="mb-3">Room List</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Room Number</th>
+                        <th>Type</th>
+                        <th>Price/Night</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="rooms-table-body">
+                    <!-- Room records injected here via app.js -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
